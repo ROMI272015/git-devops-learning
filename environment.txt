@@ -1,1 +1,3 @@
 Environment: Production Server
+Server: Linux
+Application: RAN
